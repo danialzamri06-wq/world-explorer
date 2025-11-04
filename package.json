@@ -1,0 +1,19 @@
+{
+  "name": "world-explorer",
+  "version": "1.0.0",
+  "description": "Desktop application for exploring countries and managing travel itineraries",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": ["electron", "travel", "countries", "itinerary"],
+  "author": "Mohamad Danial Bin Zamri",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0"
+  },
+  "dependencies": {
+    "fs-extra": "^11.0.0"
+  }
+}

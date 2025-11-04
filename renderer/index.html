@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3097/3097979.png" />
+</head>
+<body>
+  <header>
+    <div class="logo-section">
+      <img src="https://cdn-icons-png.flaticon.com/512/3097/3097979.png" alt="World Explorer Logo" class="logo" />
+      <h1>World Explorer</h1>
+    </div>
+    <nav>
+      <a href="index.html" class="active">Search Countries</a>
+      <a href="itinerary.html">Travel Itineraries</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="search-container">
+      <input type="text" id="country" placeholder="Enter country name..." />
+      <button id="searchBtn">Search Country</button>
+    </div>
+
+    <div class="content-box">
+      <div id="result">
+        <div class="loading">Enter a country name to explore information about it</div>
+      </div>
+    </div>
+
+    <button id="itineraryBtn" style="display:none;">Create Travel Itinerary</button>
+  </main>
+
+  <footer>
+    <div class="footer-left">
+      <h2>World Explorer</h2>
+      <p>© 2025 — Discover. Plan. Explore.</p>
+    </div>
+    <div class="footer-right">
+      <button onclick="location.href='index.html'">Search Countries</button>
+      <button onclick="location.href='itinerary.html'">Manage Itineraries</button>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
